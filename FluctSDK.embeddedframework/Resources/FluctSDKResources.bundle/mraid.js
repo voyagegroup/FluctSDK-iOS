@@ -23,7 +23,7 @@
     ERROR: 'error',
     INFO: 'info',
     READY: 'ready',
-    STATECHANGE: 'stageChange',
+    STATECHANGE: 'stateChange',
     VIEWABLECHANGE: 'viewableChange',
     EXPOSURECHANGE: 'exposureChange'
   };

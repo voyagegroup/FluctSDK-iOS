@@ -17,7 +17,6 @@
 
 #import <FluctSDK/FSSAdRequestTargeting.h>
 #import <FluctSDK/FSSConfigurationOptions.h>
-#import <FluctSDK/FSSExperimentalSettings.h>
 #import <FluctSDK/FSSPrivacySettings.h>
 
 #import <FluctSDK/FSSAdView.h>
